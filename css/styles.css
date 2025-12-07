@@ -1,0 +1,124 @@
+*{  /* para todos los elementos de la etiquetas de CSS */
+    margin:0px;
+    padding: 0px;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Quakefont";   /*<---Descargamos la fuente del videojuego*/
+    src: url(../font/dpquake_.ttf);   /*especificamos la ruta del archivo ttf*/
+    font-weight: normal;
+    font-style: normal;
+}
+body{
+    background-image: url(../img/fondo1.jpg);  /*importamos una textura de videojuego noventero*/
+    background-size: 40%;  /*establecemos el tamaño a 40% (aunque es el que se queda por defecto)*/
+    background-repeat: repeat; /*le damos un patrón de mosaico para que se repita*/
+}
+.header {
+    text-align: center;
+    border-radius: 10px; 
+    margin: 2rem auto; 
+    padding: 1rem; /*espacio interior, desde el borde al contenido*/
+    width: fit-content; /*Ancho ajustado al contenido del div*/
+}
+.header h1{       
+    font-family: 'QuakeFont';  /*llamamos a la fuente temática*/
+    font-size: 80px;
+    color: rgb(255, 193, 50);
+    text-shadow: 0 0 15px rgba(255, 59, 59, 0.814);
+}
+.header p{   
+    width: 65%;    /*Los elementos de bloque, con ancho explícito no se centran automáticamente*/
+    margin: auto;   /*Por el motivo anterior, hay que especificar esta propiedad para centrarse*/
+    margin-top: 2rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: justify;  /*Justificamos texto*/
+    line-height: 2rem;
+    color: rgb(255, 193, 50);
+    text-shadow: 0 0 15px rgba(255, 59, 59, 0.814);  /*Para crear el efecto halo*/
+
+}
+.team {
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(209, 61, 61, 0.5);
+    background-color: rgba(209, 61, 61, 0.334);
+    margin: 2rem auto;
+    display: grid;   /*usamos el display grid para la galería*/
+    grid-template-columns: repeat(5, 175px);    /*5 columnas y de ancho 175px cada una*/
+    grid-auto-rows: 1fr;   /*definimos el tamaño de las filas a 1 fracción*/
+    align-items: stretch;  /*Los estira verticalmente!*/
+    justify-content: center;
+    gap: 1.5rem;   /*tamaño de la "calle" (espacio entre viñetas)*/
+    padding: 20px; 
+    width: fit-content;  /*el tamaño del div se ajusta al contenido respetando el padding*/
+}
+.player-card {
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    align-items: center;  /*alineamos al centro*/
+    display: flex; 
+    flex-direction: column;  /*estructura del flex en columna, se apilan verticalemnte hacia abajo*/
+    background-color: rgba(30, 30, 30, 0.8);
+    padding: 10px;
+    box-sizing: border-box; /* para el padding total*/
+    overflow: hidden; /*Evitamos que el contenido se*/
+    border-radius: 0.75rem;
+    text-align: center;
+   
+}
+.team img{
+    width: 150px;
+    object-fit: cover;
+    height: 175px;
+    border-radius: 0.65rem;
+    flex-shrink: 0; /* no se reduce!! */
+}
+.team h3{
+    margin-top: 0.8rem;
+    font-family: 'QuakeFont';
+    font-size: 20px;
+    color: rgb(255, 193, 50);
+    text-shadow: 0 0 15px rgba(255, 59, 59, 0.814);
+    white-space: nowrap; /*Sin saltos de linea!*/
+
+}
+.rol{
+    margin-top: 0.5rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    font-weight: 100;
+    color: rgb(213, 192, 255);
+}
+.numero{
+    margin-top: 1.5rem;
+    font-family: 'QuakeFont';
+    color: rgb(255, 193, 50);
+    text-shadow: 0 0 15px rgb(255, 59, 59);
+    font-weight: bolder;  /*Le damos myor grosor que el bold*/
+    font-size: 40px;
+    flex-shrink: 0; /*¡para que no se reduzca!*/
+}
+.footer{
+    background: linear-gradient(to bottom, transparent, black);  /*hacemos un degradado de arriba a abajo para terminar así la paágina*/
+    width: 100%; /*importante que sea de ancho total y que no haya esquinas con radio*/
+    text-align: center;
+    margin: auto; 
+    padding: 2rem;
+    
+}
+.footer h2{
+    font-family:'Times New Roman', Times, serif;
+    margin-bottom: 1rem;
+    color: rgb(255, 193, 50);
+    text-shadow: 0 5px 20px rgba(255, 59, 59, 0.919); /*respetamos el mismo halo rojizo del .team*/
+    font-size: 30px;
+}
+.footer img{  /*Retocamos el gif animado (es el personaje principal del vieojuego Quake)*/
+    width: 150px;  
+    border-radius: 30px; /*le damos un borde muy exagerado para que parezca una ventana*/
+    box-shadow: 0 0 40px rgba(255, 65, 48, 0.853);  /*le damos un halo, al igual que el div del .team*/
+  
+}
